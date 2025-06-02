@@ -94,9 +94,16 @@ export default function Contact() {
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
             Get In Touch
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
             Ready to start your financial journey? Contact our team to schedule a consultation and discover how we can help unlock your asset potential through our exclusive programs.
           </p>
+          <Button 
+            onClick={() => window.open('mailto:rkgray7@gmail.com', '_blank')}
+            className="bg-yellow-500 hover:bg-yellow-600 text-gray-900 px-8 py-4 rounded-lg text-lg font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-xl"
+            size="lg"
+          >
+            Click here
+          </Button>
         </div>
 
         <div className="max-w-4xl mx-auto">
