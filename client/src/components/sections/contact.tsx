@@ -122,7 +122,16 @@ export default function Contact() {
                         </div>
                         <div>
                           <h4 className="font-semibold text-gray-900 mb-1">{info.title}</h4>
-                          <p className="text-gray-600 whitespace-pre-line">{info.content}</p>
+                          {info.title === "Email" ? (
+                            <a 
+                              href="mailto:rkgray7@gmail.com" 
+                              className="text-blue-600 hover:text-blue-800 transition-colors underline"
+                            >
+                              {info.content}
+                            </a>
+                          ) : (
+                            <p className="text-gray-600 whitespace-pre-line">{info.content}</p>
+                          )}
                         </div>
                       </div>
                     );
