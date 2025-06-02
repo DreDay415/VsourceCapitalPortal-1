@@ -51,16 +51,32 @@ export default function About() {
             <p className="text-lg text-gray-600 mb-6">
               Our mission is to empower clients to maximize their financial potential through innovative, secure, and transparent investment opportunities. Whether you're leveraging cash, precious metals, or bank instruments, we provide the expertise and access needed to achieve your financial goals.
             </p>
-            <p className="text-lg text-gray-600 mb-8">
-              We specialize in asset monetization and private placement programs, connecting you with exclusive opportunities while maintaining the highest standards of security and compliance.
-            </p>
-            <div className="flex flex-wrap gap-8">
-              {stats.map((stat, index) => (
-                <div key={index} className="text-center">
-                  <div className="text-3xl font-bold text-yellow-500">{stat.value}</div>
-                  <div className="text-sm text-gray-500">{stat.label}</div>
+            <h4 className="text-2xl font-bold text-gray-900 mb-4">What Sets Us Apart</h4>
+            <div className="space-y-4">
+              <div className="flex items-start space-x-3">
+                <div className="w-2 h-2 bg-yellow-500 rounded-full mt-2 flex-shrink-0"></div>
+                <div>
+                  <span className="font-semibold text-gray-900">Global Network</span> - Access to top-tier banks worldwide
                 </div>
-              ))}
+              </div>
+              <div className="flex items-start space-x-3">
+                <div className="w-2 h-2 bg-yellow-500 rounded-full mt-2 flex-shrink-0"></div>
+                <div>
+                  <span className="font-semibold text-gray-900">Exceptional Returns</span> - Innovative asset monetization strategies
+                </div>
+              </div>
+              <div className="flex items-start space-x-3">
+                <div className="w-2 h-2 bg-yellow-500 rounded-full mt-2 flex-shrink-0"></div>
+                <div>
+                  <span className="font-semibold text-gray-900">Security</span> - Your assets remain secure while generating returns
+                </div>
+              </div>
+              <div className="flex items-start space-x-3">
+                <div className="w-2 h-2 bg-yellow-500 rounded-full mt-2 flex-shrink-0"></div>
+                <div>
+                  <span className="font-semibold text-gray-900">Expert Leadership</span> - Led by experienced financial professionals
+                </div>
+              </div>
             </div>
           </div>
         </div>
