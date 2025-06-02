@@ -30,11 +30,11 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 container-max text-center text-white px-6">
         <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-          Premier Investment <br />
-          <span className="text-yellow-400">Management</span>
+          Unlock Your Financial <br />
+          <span className="text-yellow-400">Potential</span>
         </h1>
         <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto opacity-90 leading-relaxed">
-          Sophisticated portfolio management and financial consulting services for high-net-worth individuals and institutions
+          vsource1capital connects corporations and individuals with tailored financial solutions. Maximize your assets' value with our exclusive private placement programs.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button 

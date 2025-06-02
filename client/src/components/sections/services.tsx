@@ -12,40 +12,40 @@ export default function Services() {
   const services = [
     {
       icon: Briefcase,
-      title: "Portfolio Management",
-      description: "Customized investment portfolios designed to optimize returns while managing risk according to your specific objectives.",
-      features: ["Asset Allocation", "Risk Management", "Performance Monitoring"],
+      title: "Capital Advisory",
+      description: "Our capital advisory services provide expert guidance to help you make informed decisions. We assist with asset monetization, investment structuring, and strategic planning, aligning solutions with your unique financial objectives.",
+      features: ["Asset Monetization", "Investment Structuring", "Strategic Planning"],
       featured: true,
     },
     {
       icon: PieChart,
-      title: "Wealth Planning",
-      description: "Comprehensive financial planning services to help you achieve your long-term wealth objectives.",
-      features: ["Estate Planning", "Tax Optimization", "Retirement Planning"],
+      title: "Capital Access",
+      description: "We connect clients to exclusive investment opportunities, including private placement programs and trade platforms. Whether you're working with cash, bank instruments, or assets like gold bullion, we facilitate access to liquidity and high-yield programs.",
+      features: ["Private Placement Programs", "Trade Platforms", "Liquidity Access"],
     },
     {
       icon: Building,
-      title: "Institutional Services",
-      description: "Specialized investment solutions for institutions, foundations, and endowments.",
-      features: ["Fund Management", "Advisory Services", "Custom Solutions"],
+      title: "Direct Investment",
+      description: "For clients seeking hands-on opportunities, our direct investment services offer access to secure, high-return trade programs. We specialize in non-invasive strategies that keep your assets under your control while delivering consistent returns.",
+      features: ["Secure Trade Programs", "Asset Control", "Consistent Returns"],
     },
     {
       icon: Shield,
-      title: "Risk Management",
-      description: "Advanced risk assessment and mitigation strategies to protect your investments during market volatility.",
-      features: ["Risk Assessment", "Hedging Strategies", "Portfolio Protection"],
+      title: "PING Trade Programs",
+      description: "Exclusive programs for corporations and individuals with cash assets ranging from $1M to $5B (USD or EUR). Daily net ROI up to 100% of your investment per day for 10 banking days.",
+      features: ["Daily ROI up to 100%", "10 Banking Days", "$1M-$5B Range"],
     },
     {
       icon: MessageSquare,
-      title: "Financial Consulting",
-      description: "Expert financial advice and strategic planning to help you make informed investment decisions.",
-      features: ["Strategic Planning", "Market Analysis", "Investment Advisory"],
+      title: "Private Placement Program",
+      description: "Small Cap Private Placement Program facilitates the monetization of commodities and financial instruments through secure trade platform financing with top-tier banks.",
+      features: ["50-120% Monthly ROI", "10-45 Days Completion", "Top-Tier Banks"],
     },
     {
       icon: Globe,
-      title: "Global Markets",
-      description: "Access to international markets and alternative investments for diversified portfolio growth.",
-      features: ["International Equity", "Currency Hedging", "Emerging Markets"],
+      title: "Historical Assets",
+      description: "Connect holders of rare financial instruments such as Golden Eagles, Blue ZIM Bonds, and Yellow Dragons with qualified buyers in the global market.",
+      features: ["Historic Bonds", "Global Market Access", "High-Value Deals"],
     },
   ];
 
@@ -54,10 +54,10 @@ export default function Services() {
       <div className="container-max">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            Investment Services
+            Asset Monetization and Trade Solutions
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Comprehensive investment solutions tailored to meet the diverse needs of our sophisticated clientele.
+            At vsource1capital, we offer a suite of services designed to unlock the value of your assets and drive financial growth.
           </p>
         </div>
 

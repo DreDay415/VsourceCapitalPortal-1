@@ -11,18 +11,18 @@ export default function About() {
   const values = [
     {
       icon: Shield,
-      title: "Security & Trust",
-      description: "Your assets are protected with institutional-grade security measures and regulatory compliance.",
+      title: "Global Network",
+      description: "Access to top-tier banks worldwide for exclusive private placement programs and asset monetization.",
     },
     {
       icon: TrendingUp,
-      title: "Performance Excellence",
-      description: "Consistent outperformance through disciplined investment strategies and market expertise.",
+      title: "Exceptional Returns",
+      description: "Innovative asset monetization strategies delivering superior returns through secure trade platforms.",
     },
     {
       icon: Users,
-      title: "Personalized Service",
-      description: "Tailored investment solutions designed specifically for your financial goals and risk tolerance.",
+      title: "Security",
+      description: "Your assets remain secure while generating returns through our non-invasive investment strategies.",
     },
   ];
 
@@ -31,10 +31,10 @@ export default function About() {
       <div className="container-max">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            About vsource1capital
+            vsource1capital: Your Partner in Wealth Creation
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Founded on the principles of excellence, integrity, and innovation, we have been transforming wealth management for over two decades.
+            vsource1capital is an intermediary and finder, connecting corporations and individuals with tailored financial solutions.
           </p>
         </div>
 
@@ -49,10 +49,10 @@ export default function About() {
           <div>
             <h3 className="text-3xl font-bold text-gray-900 mb-6">Our Mission</h3>
             <p className="text-lg text-gray-600 mb-6">
-              To provide sophisticated investment solutions that preserve and grow our clients' wealth through disciplined research, strategic asset allocation, and personalized service.
+              Our mission is to empower clients to maximize their financial potential through innovative, secure, and transparent investment opportunities. Whether you're leveraging cash, precious metals, or bank instruments, we provide the expertise and access needed to achieve your financial goals.
             </p>
             <p className="text-lg text-gray-600 mb-8">
-              We believe in building long-term relationships based on trust, transparency, and exceptional performance. Our team of experienced professionals is dedicated to understanding your unique financial goals and creating customized strategies to achieve them.
+              We specialize in asset monetization and private placement programs, connecting you with exclusive opportunities while maintaining the highest standards of security and compliance.
             </p>
             <div className="flex flex-wrap gap-8">
               {stats.map((stat, index) => (

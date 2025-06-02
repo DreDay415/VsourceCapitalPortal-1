@@ -3,32 +3,32 @@ import { Trophy, TrendingUp, Shield } from "lucide-react";
 
 export default function Portfolio() {
   const performanceMetrics = [
-    { label: "5-Year Annualized Return", value: "12.8%", percentage: 85 },
-    { label: "Risk-Adjusted Returns (Sharpe Ratio)", value: "1.45", percentage: 72 },
-    { label: "Client Retention Rate", value: "96%", percentage: 96 },
+    { label: "Daily Net ROI", value: "Up to 100%", percentage: 100 },
+    { label: "Investment Range", value: "$5.3M - $5B", percentage: 85 },
+    { label: "Program Term", value: "10 Banking Days", percentage: 90 },
   ];
 
   const achievements = [
     {
       icon: Trophy,
-      title: "Award Recognition",
-      description: "Top Investment Manager 2023 by Wealth Management Magazine",
-      value: "★★★★★",
+      title: "Eligible Banks",
+      description: "Top 100 international banks in Europe, USA, Canada, Singapore, and select regions",
+      value: "Top 100",
       className: "investment-gradient text-white",
     },
     {
       icon: TrendingUp,
-      title: "Consistent Growth",
-      description: "Average annual portfolio growth exceeding market benchmarks",
-      value: "+15.2%",
+      title: "Security",
+      description: "Funds stay in your account, with no compounding or holds",
+      value: "100% Secure",
       className: "bg-white shadow-lg",
     },
     {
       icon: Shield,
-      title: "Risk Management",
-      description: "Superior downside protection during market volatility",
-      value: "-8.5%",
-      subtext: "vs. -18% market decline",
+      title: "Due Diligence",
+      description: "Compliance package review completed within 48 hours",
+      value: "48 Hours",
+      subtext: "Fast approval process",
       className: "bg-white shadow-lg",
     },
   ];
@@ -38,10 +38,10 @@ export default function Portfolio() {
       <div className="container-max">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            Portfolio Performance
+            Small Cap & PING Trade Programs
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Consistent results through disciplined investment strategies and comprehensive market analysis.
+            Exclusive programs for corporations and individuals with cash assets ranging from $1M to $5B (USD or EUR).
           </p>
         </div>
 
@@ -54,9 +54,9 @@ export default function Portfolio() {
             />
           </div>
           <div>
-            <h3 className="text-3xl font-bold text-gray-900 mb-6">Proven Track Record</h3>
+            <h3 className="text-3xl font-bold text-gray-900 mb-6">Program Highlights</h3>
             <p className="text-lg text-gray-600 mb-8">
-              Our investment strategies have consistently outperformed market benchmarks while maintaining controlled risk profiles. We focus on long-term value creation through careful asset selection and strategic allocation.
+              Our PING trade programs are designed for simplicity and security. Your funds never leave your account, and daily returns are paid directly to your nominated account. Trading begins within 1-2 banking days, with daily payouts starting shortly after.
             </p>
             
             <div className="space-y-6">
