@@ -53,30 +53,7 @@ export default function Team() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {teamMembers.map((member, index) => (
-            <Card key={index} className="investment-card-hover bg-white shadow-lg border-0">
-              <CardContent className="p-8 text-center">
-                <img 
-                  src={member.image}
-                  alt={`${member.name}, ${member.title}`}
-                  className="w-32 h-32 rounded-full mx-auto mb-6 object-cover shadow-lg"
-                />
-                <h3 className="text-xl font-bold text-gray-900 mb-2">{member.name}</h3>
-                <p className="text-blue-600 font-semibold mb-4">{member.title}</p>
-                <p className="text-gray-600 text-sm mb-6">{member.bio}</p>
-                <div className="flex justify-center space-x-4">
-                  <button className="text-gray-400 hover:text-blue-600 transition-colors">
-                    <Linkedin className="h-5 w-5" />
-                  </button>
-                  <button className="text-gray-400 hover:text-blue-600 transition-colors">
-                    <Mail className="h-5 w-5" />
-                  </button>
-                </div>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
+
       </div>
     </section>
   );
