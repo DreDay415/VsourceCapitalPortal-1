@@ -1,0 +1,110 @@
+Build me a one page website for Formation Capital. I want the navigation menu at the top to say home, about, reviews, services, contact. When the user clicks this menu items it scrolls them down to that section. Use HTML CSS and JS or VueJS of this build. 
+
+Pull the reviews from a Company called formation capital and pull information for the about, services and contact section from the info below. 
+
+Make all the buttons on the page with some action as you hover over them, make the site colorful with nice gradient to look more enterprise
+
+Let’s craft a refined prompt for Replit to build a one-page website for **This Doctor**, based on your original request. I’ll incorporate lessons from our previous interactions (e.g., ensuring images load correctly, applying dynamic effects like wave animations and scroll animations) and align with enterprise-grade standards as discussed earlier. The prompt will be clear, structured, and specific, ensuring Replit’s AI can generate a professional website with all the requested features.
+
+### Key Considerations from Previous Interactions
+- **Image Loading Issue**: Ensure the prompt includes clear instructions for handling images (e.g., uploading to Replit, verifying file paths).
+- 
+- **Enterprise Aesthetic**: Apply a professional color scheme, typography, and layout, as discussed in the enterprise-grade prompt refinement.
+- **Google Maps Embed**: Use the embed code for the address I provided
+
+
+
+
+**Prompt**: Build a professional one-page website for using HTML, CSS, and JavaScript on Replit. The website should have the following features and design elements:
+
+**Layout and Navigation**:
+- Include a sticky navigation menu at the top with the items: Home, About, Reviews, Services, Contact. Style the menu with a semi-transparent white background (`rgba(255, 255, 255, 0.9)`), a subtle box-shadow (`box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1)`), and a clean sans-serif font (e.g., 'Roboto', sans-serif, via Google Fonts: `<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">`).
+- Ensure clicking each menu item smoothly scrolls the user to the corresponding section using anchor links (e.g., `href="#home"`). Use CSS `scroll-behavior: smooth` for the scrolling effect.
+- Make the website fully responsive: on mobile devices (max-width: 600px), stack the navigation links vertically and reduce section padding for better readability.
+
+**Sections**:
+- **Hero Section (Home)**:
+  - Create a full-width hero section (20vh height on desktop, 15vh on mobile) with a dental-themed background image from Unsplash (e.g., `https://images.unsplash.com/photo-1519408299519-3a7468bd163b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80`). If the image isn’t available, use a solid light blue background (`#e6f0fa`) as a fallback.
+  - Apply a lightweight CSS-based parallax effect to the background image (`background-attachment: fixed` for desktop, `background-attachment: scroll` for mobile at `max-width: 800px`).
+  - Add a wave animation (inspired by https://codepen.io/wodniack/pen/VYwGEGg) at the bottom of the hero section, using four layered waves in shades of blue (`#007bff`, `#4dabf7`, `#7ac1ff`, `#b3d9ff`) with decreasing opacity (e.g., 0.7 to 0.2). Ensure the waves are lightweight and don’t impact performance.
+  - Overlay a headline (“”) in bold white text (`font-size: 1.8rem`, `font-weight: bold`, `text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3)`) and a subheadline (“Your Trusted Dentist in Santa Monica”) in smaller white text (`font-size: 0.9rem`).
+- **About Section**:
+  - Use content from  below.
+  -
+**Design and Effects**:
+- Apply a lightweight CSS-based parallax effect to the hero section’s background image (`background-attachment: fixed` for desktop, `background-attachment: scroll` for mobile at `max-width: 800px`).
+- Add subtle scroll-triggered fade-in/slide-up animations to each section (inspired by https://codepen.io/jh3y/pen/MYgaaem), using the Intersection Observer API (`opacity: 0 to 1`, `transform: translateY(50px) to 0`, `transition: 0.6s ease-out`).
+- For the navigation menu links, add a hover effect: scale by 1.1x (`transform: scale(1.1)`), change the color to a darker blue (`#0056b3`), and add a smooth transition (`transition: 0.3s ease`).
+
+**Enterprise Aesthetic**:
+- Use a professional color scheme: Primary blue (`#007bff`), white (`#ffffff`), light gray (`#f8f9fa`). Ensure high contrast for readability.
+- Use the 'Roboto' font for all text, with hierarchy: headings (`h1`, `h2`) in bold and larger sizes (`1.8rem`, `2rem`), body text in a smaller size (`1rem`).
+- Keep the layout clean with ample white space between sections (`padding: 3rem 0`).
+
+
+**Additional Notes**:
+- Optimize for performance: Use `loading="lazy"` for images, minimize JavaScript, and ensure fast load times.
+- Test the website across browsers (Chrome, Firefox, Safari) and devices.
+- Deploy the website on Replit, make it publicly accessible, and provide the URL for review.
+
+### Explanation of the Prompt
+- **Structure**: Organized into clear sections (Layout, Sections, Design, etc.) for Replit’s AI to follow.
+- **Dynamic Effects**: Included the wave animation and scroll animations you liked, ensuring they’re lightweight and professional.
+- **Image Handling**: Added detailed instructions for the team photo, addressing your previous issue with images not loading.
+- **Content Accuracy**: Used real data from the Google Maps listing and website, with placeholders for reviews.
+- **Enterprise Aesthetic**: Applied a professional design with a cohesive color scheme, typography, and layout.
+
+
+ABOUT Formation Capital Formation Capital Website Content
+
+## Company
+### Formation Capital: Your Partner in Wealth Creation
+Located in Marina Del Rey, California, Formation Capital is your trusted partner in wealth creation and asset optimization. Led by Robert Gray, we specialize in connecting corporations and individuals with tailored financial solutions, including private placement programs and asset monetization strategies. Our global network of top-tier banks ensures your assets remain secure while generating exceptional returns.
+
+Our mission is to empower clients to maximize their financial potential through innovative, secure, and transparent investment opportunities. Whether you’re leveraging cash, precious metals, or bank instruments, we provide the expertise and access needed to achieve your financial goals.
+
+## Services
+### Asset Monetization and Trade Solutions
+At Formation Capital, we offer a suite of services designed to unlock the value of your assets and drive financial growth. Our team provides personalized guidance and access to exclusive opportunities, ensuring your investments work harder for you.
+
+#### Capital Advisory
+Navigating the world of finance can be complex. Our capital advisory services provide expert guidance to help you make informed decisions. We assist with asset monetization, investment structuring, and strategic planning, aligning solutions with your unique financial objectives.
+
+#### Capital Access
+We connect clients to exclusive investment opportunities, including private placement programs and trade platforms. Whether you’re working with cash, bank instruments like SBLCs or MTNs, or assets like gold bullion, we facilitate access to liquidity and high-yield programs tailored to your needs.
+
+#### Direct Investment
+For clients seeking hands-on opportunities, our direct investment services offer access to secure, high-return trade programs. We specialize in non-invasive strategies that keep your assets under your control while delivering consistent returns, such as our PING trade programs.
+
+## Private Placement Programs
+### Small Cap & PING Trade Programs
+Formation Capital offers exclusive Small Cap & PING Trade Programs for corporations and individuals with cash assets ranging from $5.3M to $5B (USD or EUR). These programs deliver exceptional daily returns while ensuring your funds remain secure in your account—no SWIFT blocks, no fund movement.
+
+#### Program Highlights
+- **Daily Net ROI**: Up to 100% of your investment per day for 10 banking days.
+- **Minimum Investment**: $5.3M; Maximum: $5B.
+- **Eligible Banks**: Top 100 international banks in Europe, USA, Canada, Singapore, and select regions (no Russian or Chinese banks).
+- **Program Term**: 10 banking days, with options for rolls and extensions.
+- **Security**: Funds stay in your account, with no compounding or holds.
+
+#### How It Works
+1. Submit your compliance package, including KYC, a current bank statement, and a BCL or RWA letter signed by two bank officers.
+2. Due diligence is completed within 48 hours.
+3. Upon approval, sign the Trade Contract.
+4. Trading begins within 1-2 banking days, with daily payouts starting shortly after.
+
+#### Why Choose Our Programs?
+Our PING trade programs are designed for simplicity and security. Your funds never leave your account, and daily returns are paid directly to your nominated account. With a focus on transparency and efficiency, we ensure a seamless process from compliance to payout. Contact us to discuss eligibility and take the first step.
+
+## Contact Us
+### Contact Formation Capital
+Ready to explore how Formation Capital can help you achieve your financial goals? Our team is here to answer your questions and guide you through our services.
+
+**Formation Capital**  
+4098 Glencoe Avenue  
+Marina Del Rey, CA 90292  
+
+**Phone**: (310) 207-5460 (Office) | (516) 474-0412 (Text/Cell)  
+**Email**: rkgray7@gmail.com  
+
+We look forward to partnering with you to unlock the full potential of your assets
