@@ -143,13 +143,13 @@ export default function Contact() {
             <Card className="bg-white shadow-xl border-0">
               <CardContent className="p-8">
                 <img 
-                  src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" 
-                  alt="Modern office building in financial district" 
+                  src="https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" 
+                  alt="Marina Del Rey waterfront office location" 
                   className="rounded-xl w-full h-48 object-cover mb-4"
                 />
                 <h4 className="font-semibold text-gray-900 mb-2">Visit Our Office</h4>
                 <p className="text-gray-600 text-sm">
-                  Located in the heart of the financial district, our office provides a professional environment for client consultations and meetings.
+                  Located in Marina Del Rey, our waterfront office provides a professional environment for client consultations and meetings with stunning harbor views.
                 </p>
               </CardContent>
             </Card>
