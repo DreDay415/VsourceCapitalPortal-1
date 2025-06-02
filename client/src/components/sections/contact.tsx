@@ -95,7 +95,7 @@ export default function Contact() {
             Get In Touch
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Ready to start your investment journey? Contact our team to schedule a consultation and discover how we can help achieve your financial goals.
+            Ready to start your financial journey? Contact our team to schedule a consultation and discover how we can help unlock your asset potential through our exclusive programs.
           </p>
         </div>
 
@@ -178,11 +178,12 @@ export default function Contact() {
                         <SelectValue placeholder="Select an option" />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="portfolio-management">Portfolio Management</SelectItem>
-                        <SelectItem value="wealth-planning">Wealth Planning</SelectItem>
-                        <SelectItem value="institutional">Institutional Services</SelectItem>
-                        <SelectItem value="alternative">Alternative Investments</SelectItem>
-                        <SelectItem value="family-office">Family Office Services</SelectItem>
+                        <SelectItem value="capital-advisory">Capital Advisory</SelectItem>
+                        <SelectItem value="capital-access">Capital Access</SelectItem>
+                        <SelectItem value="direct-investment">Direct Investment</SelectItem>
+                        <SelectItem value="ping-trade">PING Trade Programs</SelectItem>
+                        <SelectItem value="private-placement">Private Placement Program</SelectItem>
+                        <SelectItem value="historical-assets">Historical Assets</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>

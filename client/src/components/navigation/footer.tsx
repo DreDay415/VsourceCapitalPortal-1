@@ -25,7 +25,7 @@ export default function Footer() {
               <span className="text-xl font-bold">vsource1capital</span>
             </div>
             <p className="text-white/80 mb-6">
-              Premier investment management firm providing sophisticated portfolio management and financial consulting services.
+              Located in Los Angeles vsource1capital specializes in connecting corporations and individuals with tailored financial solutions, including private placement programs and asset monetization strategies.
             </p>
             <div className="flex space-x-4">
               <button className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center hover:bg-white/30 transition-colors">
@@ -48,7 +48,7 @@ export default function Footer() {
                   onClick={() => scrollToSection("services")}
                   className="hover:text-white transition-colors"
                 >
-                  Portfolio Management
+                  Capital Advisory
                 </button>
               </li>
               <li>
@@ -56,7 +56,7 @@ export default function Footer() {
                   onClick={() => scrollToSection("services")}
                   className="hover:text-white transition-colors"
                 >
-                  Wealth Planning
+                  Capital Access
                 </button>
               </li>
               <li>
@@ -64,7 +64,7 @@ export default function Footer() {
                   onClick={() => scrollToSection("services")}
                   className="hover:text-white transition-colors"
                 >
-                  Institutional Services
+                  Direct Investment
                 </button>
               </li>
               <li>
@@ -72,7 +72,7 @@ export default function Footer() {
                   onClick={() => scrollToSection("services")}
                   className="hover:text-white transition-colors"
                 >
-                  Alternative Investments
+                  PING Trade Programs
                 </button>
               </li>
               <li>
@@ -80,7 +80,7 @@ export default function Footer() {
                   onClick={() => scrollToSection("services")}
                   className="hover:text-white transition-colors"
                 >
-                  Family Office Services
+                  Private Placement Program
                 </button>
               </li>
             </ul>
