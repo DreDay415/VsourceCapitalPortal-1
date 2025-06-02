@@ -41,20 +41,5 @@ export default function Team() {
     },
   ];
 
-  return (
-    <section id="team" className="section-padding bg-gray-50">
-      <div className="container-max">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            Leadership Team
-          </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Meet the experienced professionals who guide our investment strategies and client relationships.
-          </p>
-        </div>
-
-
-      </div>
-    </section>
-  );
+  return null;
 }
