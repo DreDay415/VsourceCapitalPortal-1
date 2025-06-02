@@ -69,7 +69,7 @@ export default function Header() {
               </button>
             ))}
             <Button 
-              onClick={() => scrollToSection("contact")}
+              onClick={() => window.open('mailto:rkgray7@gmail.com', '_blank')}
               className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg"
             >
               Contact
@@ -99,7 +99,7 @@ export default function Header() {
                 </button>
               ))}
               <Button 
-                onClick={() => scrollToSection("contact")}
+                onClick={() => window.open('mailto:rkgray7@gmail.com', '_blank')}
                 className="w-full bg-blue-600 hover:bg-blue-700 text-white mt-4"
               >
                 Contact
