@@ -130,16 +130,16 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-6">Contact</h4>
             <ul className="space-y-3 text-white/80">
               <li className="flex items-start space-x-2">
-                <span>123 Financial District</span>
+                <span>13924 Panay Way 402</span>
               </li>
               <li className="flex items-start space-x-2">
-                <span>New York, NY 10005</span>
+                <span>Marina Del Rey, CA 90292</span>
               </li>
               <li className="flex items-start space-x-2">
-                <span>+1 (555) 123-4567</span>
+                <span>(516) 474-0412</span>
               </li>
               <li className="flex items-start space-x-2">
-                <span>info@vsource1capital.com</span>
+                <span>rkgray7@gmail.com</span>
               </li>
             </ul>
           </div>

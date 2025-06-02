@@ -68,17 +68,17 @@ export default function Contact() {
     {
       icon: MapPin,
       title: "Office Address",
-      content: "123 Financial District\nNew York, NY 10005",
+      content: "13924 Panay Way 402\nMarina Del Rey, CA 90292",
     },
     {
       icon: Phone,
       title: "Phone",
-      content: "+1 (555) 123-4567",
+      content: "(516) 474-0412",
     },
     {
       icon: Mail,
       title: "Email",
-      content: "info@vsource1capital.com",
+      content: "rkgray7@gmail.com",
     },
     {
       icon: Clock,
