@@ -65,13 +65,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Enhanced Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
-        <div className="flex flex-col items-center space-y-2">
-          <span className="text-sm opacity-80">Scroll to explore</span>
-          <ChevronDown className="h-6 w-6" />
-        </div>
-      </div>
+      
     </section>
   );
 }
