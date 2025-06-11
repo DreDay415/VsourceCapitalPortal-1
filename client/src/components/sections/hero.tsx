@@ -58,9 +58,9 @@ export default function Hero() {
             <Users className="mr-2 h-5 w-5" />
             Start Your Journey
           </Button>
-          <Button size="lg" variant="outline" className="border-2 border-white/30 text-white hover:bg-white hover:text-black px-10 py-4 text-lg backdrop-blur-sm transform hover:scale-105 transition-all duration-300">
+          <Button size="lg" variant="outline" className="border-2 border-white/30 text-black bg-white/90 hover:bg-white hover:text-black px-10 py-4 text-lg backdrop-blur-sm transform hover:scale-105 transition-all duration-300">
             <Shield className="mr-2 h-5 w-5" />
-            View Portfolio
+            Contact Us
           </Button>
         </div>
       </div>
