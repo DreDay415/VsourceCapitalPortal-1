@@ -101,28 +101,23 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-lg font-semibold mb-6 text-white">Contact</h3>
+            <h3 className="text-lg font-semibold mb-6 text-white">Contact Us</h3>
             <div className="space-y-4">
               <div className="flex items-start space-x-3">
                 <MapPin className="h-5 w-5 text-blue-400 mt-0.5 flex-shrink-0" />
                 <div className="text-gray-300">
-                  <p>123 Financial District</p>
-                  <p>New York, NY 10004</p>
+                  <p>13924 Panay Way 402</p>
+                  <p>Marina Del Rey, CA 90292</p>
                 </div>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="h-5 w-5 text-blue-400 flex-shrink-0" />
-                <span className="text-gray-300">+1 (555) 123-4567</span>
+                <span className="text-gray-300">(516) 474-0412</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="h-5 w-5 text-blue-400 flex-shrink-0" />
-                <span className="text-gray-300">info@vsource1capital.com</span>
+                <span className="text-gray-300">rkgray7@gmail.com</span>
               </div>
-            </div>
-
-            <div className="mt-6 p-4 bg-white/5 rounded-lg border border-white/10">
-              <p className="text-sm text-gray-400 mb-2">Office Hours</p>
-              <p className="text-white font-medium">Mon-Fri: 8:00 AM - 6:00 PM EST</p>
             </div>
           </div>
         </div>
