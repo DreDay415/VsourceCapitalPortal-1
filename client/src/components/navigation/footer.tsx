@@ -78,27 +78,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Company */}
-          <div>
-            <h3 className="text-lg font-semibold mb-6 text-white">Company</h3>
-            <ul className="space-y-3">
-              {[
-                "About Us",
-                "Our Team", 
-                "Leadership",
-                "Careers",
-                "News & Insights",
-                "Awards"
-              ].map((item) => (
-                <li key={item}>
-                  <a href="#" className="text-gray-400 hover:text-white transition-colors hover:translate-x-1 transform duration-200 inline-block">
-                    {item}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
           {/* Contact */}
           <div>
             <h3 className="text-lg font-semibold mb-6 text-white">Contact Us</h3>
